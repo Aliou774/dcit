@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Agents ARTP uniquement : adresse @artp.sn vérifiée (lien reçu par e-mail)
+    function agent() {
+      return request.auth != null
+        && request.auth.token.email_verified == true  // retirer cette ligne si requireVerifiedEmail=false
+        && request.auth.token.email.matches('.*@artp[.]sn$');
+    }
+
+    match /fhAnalyses/{id} {
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow read, update, delete: if agent() && resource.data.uid == request.auth.uid;
+      match /chunks/{chunk} {
+        allow read, write: if agent()
+          && get(/databases/$(database)/documents/fhAnalyses/$(id)).data.uid == request.auth.uid;
+      }
+    }
+
+    // Archives FH : visibles par tous les agents, modifiables/supprimables par leur auteur
+    match /fhPocRuns/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if agent() && resource.data.uid == request.auth.uid;
+      match /chunks/{chunk} {
+        allow read: if agent();
+        allow write: if agent()
+          && get(/databases/$(database)/documents/fhPocRuns/$(id)).data.uid == request.auth.uid;
+      }
+    }
+
+    // Registre des équipements (module Homologation) : partagé entre agents
+    match /homologations/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update: if agent();
+      allow delete: if agent() && resource.data.uid == request.auth.uid;
+    }
+
+    // PV de démantèlement (module Traitement des interférences) : partagés entre agents
+    match /demantelements/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if agent() && resource.data.uid == request.auth.uid;
+    }
+
+    // Annuaire des agents (destinataires des notifications e-mail)
+    match /agents/{uid} {
+      allow read: if agent();
+      allow write: if agent() && request.auth.uid == uid;
+    }
+  }
+}
