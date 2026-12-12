@@ -1,0 +1,79 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Agents ARTP uniquement : adresse @artp.sn vérifiée (lien reçu par e-mail)
+    function agent() {
+      return request.auth != null
+        && request.auth.token.email_verified == true  // retirer cette ligne si requireVerifiedEmail=false
+        && request.auth.token.email.matches('.*@artp[.]sn$');
+    }
+
+    match /fhAnalyses/{id} {
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow read, update, delete: if agent() && resource.data.uid == request.auth.uid;
+      match /chunks/{chunk} {
+        allow read, write: if agent()
+          && get(/databases/$(database)/documents/fhAnalyses/$(id)).data.uid == request.auth.uid;
+      }
+    }
+
+    // Archives FH : visibles par tous les agents, modifiables/supprimables par leur auteur
+    match /fhPocRuns/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if agent() && resource.data.uid == request.auth.uid;
+      match /chunks/{chunk} {
+        allow read: if agent();
+        allow write: if agent()
+          && get(/databases/$(database)/documents/fhPocRuns/$(id)).data.uid == request.auth.uid;
+      }
+    }
+
+    // Registre des équipements (module Homologation) : partagé entre agents
+    match /homologations/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update: if agent();
+      allow delete: if agent() && resource.data.uid == request.auth.uid;
+    }
+
+    // PV de démantèlement (module Traitement des interférences) : partagés entre agents
+    match /demantelements/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if agent() && resource.data.uid == request.auth.uid;
+    }
+
+    // Saisie directe des liaisons FH : propres à chaque agent
+    match /fhSaisies/{id} {
+      allow read, update, delete: if agent() && resource.data.uid == request.auth.uid;
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+    }
+
+    // Plaintes pour brouillage : partagées entre agents
+    match /plaintes/{id} {
+      allow read: if agent();
+      allow create: if agent() && request.resource.data.uid == request.auth.uid;
+      allow update: if agent();
+    }
+
+    // Dossiers de suivi QoS/QoE (un par PV) : partagés entre agents
+    match /suivis/{id} {
+      allow read: if agent();
+      allow create: if agent();
+      allow update: if agent();
+    }
+
+    // Référentiel mémorisé des positions de sites FH : partagé entre agents
+    match /fhSites/{key} {
+      allow read, create, update: if agent();
+    }
+
+    // Annuaire des agents (destinataires des notifications e-mail)
+    match /agents/{uid} {
+      allow read: if agent();
+      allow write: if agent() && request.auth.uid == uid;
+    }
+  }
+}
