@@ -1,0 +1,9 @@
+Photos de l'accueil (facultatif)
+--------------------------------
+Déposez ici vos vraies photos, au format JPG, avec ces noms exacts :
+  scene-1.jpg  -> Sur le terrain
+  scene-2.jpg  -> Analyse du spectre
+  scene-3.jpg  -> Homologation
+  scene-4.jpg  -> Qualité de service
+Format conseillé : paysage, 1920 x 1080 px minimum, moins de 400 Ko chacune.
+Une photo absente est simplement remplacée par l'illustration animée.

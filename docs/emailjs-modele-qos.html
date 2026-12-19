@@ -1,0 +1,41 @@
+<!-- Modèle EmailJS « PV QoS/QoE » : Email Templates > Create New Template > Content > Code Editor.
+     To Email : {{to_email}}   ·   Subject : {{subject}}   ·   From Name : Plateforme Contrôle technique – ARTP -->
+<div style="margin:0;padding:24px 12px;background:#eef2f8;font-family:Segoe UI,Arial,Helvetica,sans-serif;color:#1d2b45;">
+  <div style="max-width:640px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;border:1px solid #d9e1ef;">
+    <div style="background:#0d2d61;padding:16px 26px;">
+      <table role="presentation" style="border-collapse:collapse;"><tr>
+        <td style="padding:0 16px 0 0;vertical-align:middle;"><img src="https://dcitartp.vercel.app/logo-artp.png" alt="ARTP" width="60" height="60" style="display:block;border:0;border-radius:50%;background:#ffffff;"></td>
+        <td style="vertical-align:middle;"><div style="color:#ffffff;font-size:15px;font-weight:700;line-height:1.3;">Autorité de Régulation des Télécommunications et des Postes</div>
+        <div style="color:#b8c7e6;font-size:12.5px;margin-top:3px;">Direction du Contrôle et de l’Inspection Technique</div></td>
+      </tr></table>
+    </div>
+    <div style="padding:26px;">
+      <div style="display:inline-block;background:#e8f0fe;color:#1f5fd6;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;">À l’attention des équipes QoS / QoE</div>
+      <h1 style="margin:12px 0 6px;font-size:19px;line-height:1.35;color:#0d2d61;">Nouveau procès-verbal de démantèlement {{numero}}</h1>
+      <p style="margin:0 0 18px;font-size:14.5px;line-height:1.6;">Bonjour,<br>
+        Les agents de contrôle viennent d’enregistrer un procès-verbal de démantèlement d’équipement radioélectrique dont les <b>effets touchent les services des opérateurs</b>. Un suivi de votre part est attendu.</p>
+
+      <table role="presentation" style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:18px;">
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;width:32%;">Référence du PV</td><td style="padding:9px 12px;border:1px solid #e1e8f4;font-weight:700;">{{numero}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Date</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{date_pv}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Zone / localité</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{zone}}<br><span style="color:#7a88a3;font-size:12.5px;">Coordonnées : {{coordonnees}}</span></td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Utilisateur de l’équipement</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{utilisateur}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Équipement(s) démantelé(s)</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{equipements}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Perturbations constatées</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{raisons}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Opérateur(s) concerné(s)</td><td style="padding:9px 12px;border:1px solid #e1e8f4;font-weight:700;">{{operateurs}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Agents signataires</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{agents}}</td></tr>
+        <tr><td style="padding:9px 12px;background:#f4f7fc;border:1px solid #e1e8f4;color:#5b6b86;">Plainte d’origine</td><td style="padding:9px 12px;border:1px solid #e1e8f4;">{{plainte_ref}}</td></tr>
+      </table>
+
+      <p style="margin:0;font-size:13px;color:#5b6b86;">Le procès-verbal signé est disponible en PDF (pièce jointe, si activée) et dans la plateforme.</p>
+
+      <div style="text-align:center;margin:26px 0 8px;">
+        <a href="{{link}}" style="display:inline-block;background:#1f5fd6;color:#ffffff;text-decoration:none;font-weight:700;font-size:14.5px;padding:12px 28px;border-radius:8px;">{{link_label}}</a>
+      </div>
+      <div style="font-size:12px;color:#7a88a3;text-align:center;">Connexion requise avec votre compte @artp.sn · Saisi par {{agent}}</div>
+    </div>
+    <div style="background:#f4f7fc;border-top:1px solid #e1e8f4;padding:14px 26px;font-size:11.5px;color:#7a88a3;line-height:1.5;">
+      Message envoyé automatiquement par la plateforme de contrôle technique de l’ARTP (Direction DCIT). Merci de ne pas répondre à cet e-mail.
+    </div>
+  </div>
+</div>
