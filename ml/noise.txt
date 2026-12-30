@@ -1,0 +1,761 @@
+Park Air T6-RV VHF Receiver
+User Documentation
+ T6-D-USER-RV-EN
+Product Code:                                         T6-D-USER-RV-EN
+Part Number:                                          31-30T6RVEN
+Version                                               1.3
+Published By:                                         Northrop Grumman
+                                                      Park Air Systems Ltd
+                                                      Market Deeping
+                                                      Peterborough PE6 8UE
+                                                      From outside UK, +44 1778 345434
+                                            © Park Air Systems Ltd 2017
+             All rights reserved. No part of this publication may be reproduced or transmitted in any form or by
+                 any means, electronic, mechanical, photocopying, recording or otherwise without the prior
+                                                   permission of the publisher.
+                     This information and intellectual property contained herein is confidential between
+                Northrop Grumman and the client and remains the exclusive property of Northrop Grumman.
+                            Northrop Grumman does not warrant that this document is error free.
+This user documentation gives the necessary information for a user to install and understand the operation of
+the radio supplied by Northrop Grumman.
+Copyright and trademarks
+that the copyright of any third party information is retained by the respective holder. Similarly, any trademarks
+respective holder.
+Restrictions on use
+                                               European States with restrictions on use
+                                  EU / EFTA member
+                                                            All countries
+                                  states intended for use
+                                  Member states with
+                                  restrictive use
+T6-D-USER-RV-EN                                                 Page iii
+© Park Air Systems Limited 2017
+Health and safety
+                         This equipment is covered by the European Directive 2012/19/EU.
+                         Items must not be disposed of in domestic waste.
+                         Disposal must be made using designated collection facilities appointed by the government
+                         or the local authorities in your area.
+                         RoHS Directive 2011/65/EU compliant.
+A warning is used to show possible danger to personnel. In this documentation, warnings are shown by the
+following symbols:
+                                  Shows electrical danger to personnel
+                                  Shows a specified danger to personnel
+                                  Shows a non-ionizing radiation hazard
+A caution is used to show possible danger to the equipment. In this documentation, cautions are shown by the
+following symbols:
+                                  Shows the presence of electrostatic sensitive devices (ESDs)
+                                   Shows a specified danger to the equipment
+T6-D-USER-RV-EN                                        Page iv
+© Park Air Systems Limited 2017
+           Dangerous voltage
+           You must be suitably qualified to terminate a mains supply to the equipment.
+           No user serviceable parts inside the radio
+           There are no user serviceable parts inside the radio. Access to the fan is from the rear of the radio.
+           Double pole/neutral fusing
+           AC socket-outlet
+           The AC socket-outlet must be installed near the radio and must have easy access.
+           Earth connection
+           This equipment must be earthed. The earth terminal of the AC connector must be used as the safety
+           AC and/or DC supply
+           AC supply fuse rating
+           The radio AC supply must have a 5 Amp time-delay fuse fitted.
+          Unauthorized modifications
+           Modern electronic equipment contains Electrostatic Sensitive Devices (ESDs). Use necessary
+           precautions to prevent damage to such devices.
+           RF switch control signal
+           Only enable the RF switch control setting on a radio that is connected directly to either another
+           Park Air T6 radio’s internal relay or a Park Air solid-state relay. The DC signal used for switching these
+           relays can cause other equipment to not function correctly and reduce system performance.
+T6-D-USER-RV-EN                                         Page v
+© Park Air Systems Limited 2017
+           J4 LINK cable
+           Do not use a standard CAT 6 cable to connect a pair of radios’ LINK connectors. The white J4 LINK
+           cable is a non-standard cable and must be used. It connects a pair of radios configured for automatic
+           ACTIVE/INACTIVE control with the Park Air J4-4WEMSWITCH. Only pins 3 and 7 are connected.
+           Frequency counter accuracy
+           Make sure the stability, accuracy and resolution specifications of the frequency counter used exceed
+           that of the reference oscillator. Wherever possible, use an external frequency standard, for example,
+           GPS or an off-air standard.
+T6-D-USER-RV-EN                                      Page vi
+© Park Air Systems Limited 2017
+        ĞĐůĂƌĂƚŝŽŶŽĨĐŽŶĨŽƌŵŝƚǇ
+         ŽŵƉĂŶǇ                 WĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ;ĂǁŚŽůůǇŽǁŶĞĚƐƵďƐŝĚŝĂƌǇŽĨEŽƌƚŚƌŽƉ
+         ŝŶĨŽƌŵĂƚŝŽŶ             'ƌƵŵŵĂŶŽƌƉŽƌĂƚŝŽŶͿ
+                                  EŽƌƚŚĨŝĞůĚƐ͕DĂƌŬĞƚĞĞƉŝŶŐ͕WĞƚĞƌďŽƌŽƵŐŚ͕Wϲϴh
+                                  нϰϰϭϳϳϴϯϰϱϰϯϰ
+         WƌŽĚƵĐƚ͕ŵŽĚĞů;ƉĂƌƚ    WZ</Zdϲ
+                                  dϲͲZs;ϮϰͲϬϯϲϭϬϬϯϭͬϭĨŝƌŵǁĂƌĞϲϱͲϬϬϬϬϬϴϰϭͬϮͿ
+                                  'ƌŽƵŶĚƚŽĂŝƌƌĞĐĞŝǀĞƌĨŽƌƵƐĞŝŶƚŚĞs,&ĂĞƌŽŶĂƵƚŝĐĂůďĂŶĚƵƐŝŶŐ
+                                  Ϯϱͬϴ͘ϯϯŬ,ǌĐŚĂŶŶĞůƐƉĂĐŝŶŐ
+         ^ƚĂŶĚĂƌĚƐ               EϲϬϵϱϬͲϭ;ϮϬϬϲнϭ͗ϮϬϭϬ͕ŝŶĐŽƌƉŽƌĂƚŝŶŐĂŵĞŶĚŵĞŶƚϭϭ͗ϮϬϬϵͿ
+                                  EϯϬϭϰϴϵͲϭ;sϮ͘ϭ͘ϭϮϬϭϲͲϭϭͿͬEϯϬϭϰϴϵͲϮϮ;sϭ͘ϯ͘ϭϮϬϬϯͲϭϭ
+                                  EϯϬϬϲϳϲͲϭ;sϭ͘ϱ͘ϮϮϬϭϭͲϬϯͿͬEϯϬϬϲϳϲͲϮ;sϮ͘ϭ͘ϭϮϬϭϱͲϭϮͿ
+         EŽƚŝĨŝĞĚďŽĚǇ           dms^md;ϬϭϲϴͿ
+                                  KĐƚĂŐŽŶ,ŽƵƐĞ͕ŽŶĐŽƌĚĞtĂǇ͕^ĞŐĞŶƐǁŽƌƚŚEŽƌƚŚ͕&ĂƌĞŚĂŵ͕
+                                  ,ĂŵƉƐŚŝƌĞ͕WKϭϱϱZ>
+                                  hͲƚǇƉĞĞǆĂŵŝŶĂƚŝŽŶĐĞƌƚŝĨŝĐĂƚĞdͲZϬϬϬϬϮϯ
+        dŚŝƐĚĞĐůĂƌĂƚŝŽŶŽĨĐŽŶĨŽƌŵŝƚǇŝƐŝƐƐƵĞĚƵŶĚĞƌƚŚĞƐŽůĞƌĞƐƉŽŶƐŝďŝůŝƚǇŽĨƚŚĞŵĂŶƵĨĂĐƚƵƌĞƌ͘
+        dŚĞƉƌŽĚƵĐƚŚĂƐďĞĞŶƚĞƐƚĞĚƚŽƚŚĞůŝƐƚĞĚƐƚĂŶĚĂƌĚƐĂŶĚŝƐĐŽŶĨŝƌŵĞĚĂƐďĞŝŶŐŝŶĐŽŵƉůŝĂŶĐĞ
+        ǁŝƚŚƚŚĞĞƐƐĞŶƚŝĂůƌĞƋƵŝƌĞŵĞŶƚƐĂŶĚƉƌŽǀŝƐŝŽŶƐŽĨŝƌĞĐƚŝǀĞϮϬϭϰͬϱϯͬh;ZͿ͕ŝƌĞĐƚŝǀĞ
+        ϮϬϭϮͬϭϵͬh;tͿĂŶĚŝƌĞĐƚŝǀĞϮϬϭϭͬϲϱͬh;ZŽ,^ϮͿ͘
+        dŚĞƚĞĐŚŶŝĐĂůĚŽĐƵŵĞŶƚĂƚŝŽŶƌĞůĞǀĂŶƚƚŽƚŚĞƉƌŽĚƵĐƚǁŝůůďĞŚĞůĚĂƚWĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ
+        ĨŽƌŶŽƚůĞƐƐƚŚĂŶƚĞŶǇĞĂƌƐĂĨƚĞƌƚŚĞůĂƐƚƉƌŽĚƵĐƚŚĂƐďĞĞŶŵĂŶƵĨĂĐƚƵƌĞĚ͘
+                                                            dĞĐŚŶŝĐĂůŝƌĞĐƚŽƌ͕WĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ
+T6-D-USER-RV-EN                                           Page vii
+© Park Air Systems Limited 2017
+     ĞĐůĂƌĂƚŝŽŶŽĨ^ƵŝƚĂďŝůŝƚǇĨŽƌhƐĞ
+     ŽŵƉĂŶǇ                     WĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ;ĂǁŚŽůůǇŽǁŶĞĚƐƵďƐŝĚŝĂƌǇŽĨEŽƌƚŚƌŽƉ
+     ŝŶĨŽƌŵĂƚŝŽŶ                 'ƌƵŵŵĂŶŽƌƉŽƌĂƚŝŽŶͿ
+                                  EŽƌƚŚĨŝĞůĚƐ͕DĂƌŬĞƚĞĞƉŝŶŐ͕WĞƚĞƌďŽƌŽƵŐŚ͕Wϲϴh
+                                  нϰϰϭϳϳϴϯϰϱϰϯϰ
+     WƌŽĚƵĐƚ͕ŵŽĚĞů;ƉĂƌƚ        WZ</Zdϲ
+                                  dϲͲZs;ϮϰͲϬϯϲϭϬϬϯϭͿ
+                                  'ƌŽƵŶĚƚŽĂŝƌƌĞĐĞŝǀĞƌĨŽƌƵƐĞŝŶƚŚĞs,&ĂĞƌŽŶĂƵƚŝĐĂůďĂŶĚƵƐŝŶŐ
+                                  Ϯϱͬϴ͘ϯϯŬ,ǌĐŚĂŶŶĞůƐƉĂĐŝŶŐ
+     ^ƚĂŶĚĂƌĚƐ                   EϯϬϬϲϳϲͲϭ;sϭ͘ϱ͘ϮϮϬϭϭͲϬϯͿͬEϯϬϬϲϳϲͲϮ;sϮ͘ϭ͘ϭϮϬϭϱͲϭϮͿ
+                                  Ͳϭϯϳ͕ǀŽůƵŵĞƐϭ͕ϰĂŶĚϱ
+     ŽŶĚŝƚŝŽŶƐŽĨƵƐĞ           /ŶĨŽƌŵĂƚŝŽŶŽŶƵƐĞ͕ƉĞƌĨŽƌŵĂŶĐĞ͕ĞŶǀŝƌŽŶŵĞŶƚ͕ŝŶƐƚĂůůĂƚŝŽŶĂŶĚ
+                                  ŵĂŝŶƚĞŶĂŶĐĞĐĂŶďĞĨŽƵŶĚŝŶƚŚĞƉƌŽĚƵĐƚƵƐĞƌĚŽĐƵŵĞŶƚĂƚŝŽŶdϲͲ
+                                  Ͳh^ZͲZsͲE
+     dŚĞƉƌŽĚƵĐƚŚĂƐďĞĞŶƚĞƐƚĞĚƚŽƚŚĞůŝƐƚĞĚƐƚĂŶĚĂƌĚƐĂŶĚŝƐĚĞĐůĂƌĞĚĂƐďĞŝŶŐŝŶĐŽŵƉůŝĂŶĐĞ
+     ǁŝƚŚƚŚĞĞƐƐĞŶƚŝĂůƌĞƋƵŝƌĞŵĞŶƚƐĂŶĚƉƌŽǀŝƐŝŽŶƐŽĨŝƌĞĐƚŝǀĞϮϬϭϰͬϱϯͬh;ZͿ͕
+     /ŶƚĞƌŽƉĞƌĂďŝůŝƚǇZĞŐƵůĂƚŝŽŶ;ͿEŽϱϱϮͬϮϬϬϰ͕/ŶƚĞƌŽƉĞƌĂďŝůŝƚǇĐŚĂŶŶĞůƐƉĂĐŝŶŐ;ͿEŽ
+     ϭϬϳϵͬϮϬϭϮĂŶĚ/KŶŶĞǆϭϬĞĚŝƚŝŽŶϮǀŽůƵŵĞϯƉĂƌƚϮĐŚĂƉƚĞƌϮ͕ĂŶĚŝƐƚŚĞƌĞĨŽƌĞƐƵŝƚĂďůĞ
+     ĨŽƌdDƵƐĞ͘
+     dŚĞƚĞĐŚŶŝĐĂůĚŽĐƵŵĞŶƚĂƚŝŽŶƌĞůĞǀĂŶƚƚŽƚŚĞƉƌŽĚƵĐƚǁŝůůďĞŚĞůĚĂƚWĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ
+     ĨŽƌŶŽƚůĞƐƐƚŚĂŶƚĞŶǇĞĂƌƐĂĨƚĞƌƚŚĞůĂƐƚƉƌŽĚƵĐƚŚĂƐďĞĞŶŵĂŶƵĨĂĐƚƵƌĞĚ͘
+                                                      dĞĐŚŶŝĐĂůŝƌĞĐƚŽƌ͕WĂƌŬŝƌ^ǇƐƚĞŵƐ>ŝŵŝƚĞĚ
+T6-D-USER-RV-EN                                      Page viii
+© Park Air Systems Limited 2017
+Park Air Sapphire
+The Sapphire concept builds on almost 50 years of Park Air innovation, delivering a truly integrated approach to
+providing ground-to-air solutions.
+The aim of Sapphire is to optimise the customer’s experience. The result is a coherent and unified collection of
+system components, backed up by a tailored suite of support services.
+for ATC communication systems. Just as importantly, the Sapphire components are designed to integrate
+perfectly for stress-free implementation and operation.
+can trust. Now Sapphire represents the pinnacle of Park Air expertise, innovation and industry knowledge.
+At the heart of Sapphire is the latest evolution of the world’s leading ground-to-air radio platform, the Park Air T6.
+Packed with the latest technology, the T6 Radios offer outstanding performance for VHF and UHF coverage.
+T6-D-USER-RV-EN                                        Page ix
+© Park Air Systems Limited 2017
+V2 Park Air Services
+                      International,                    +44 1778 381557
+Mail:                        Customer Services Department
+                             Northrop Grumman
+                             Park Air Systems Ltd
+                             Market Deeping
+                             Peterborough PE6 8UE
+Mobile App:                  The free Park Air Sapphire app is available from the App Store™ and Google Play™.
+T6-D-USER-RV-EN                                         Page x
+© Park Air Systems Limited 2017
+About this user documentation
+This user documentation has nine sections:
+        Section 1. Overview
+        Section 2. Description - the human machine interface and detailed connectivity
+        Section 3. Installation - standalone, the Park Air C4 cabinet and legacy T6 cabinet
+        Section 4. Front panel operation - how to use the Park Air T6-RV
+        Section 5. Web server operation - how to use the web server hosted in the radio
+        Section 6. Maintenance - periodic tasks and part replacement
+        Section 7. Connector information - interface types and levels
+        Section 8. Specification
+        Section 9. Associated equipment
+        Quick start - a copy of the quick start guide supplied with the radio
+        Index - to help the reader find keywords and topics.
+A cross-reference to a section is shown as the section or sub-section number and the title. An example is,
+4.2.4 Information.
+A cross-reference to a page is shown as the page number. An example is, page 4-3.
+A glossary of terms can be found in Glossary of abbreviations, acronyms and technical terms on page xii. To help
+the reader, the first time a term is used in the book, it is italicized and emboldened. An example is, main/standby.
+A table of associated equipment from the Park Air Sapphire range can be found in Associated equipment. To help
+the reader, the first time a product is mentioned in the book, it is italicized. An example is Park Air C4 cabinet.
+The electronic (PDF) version of this documentation has text-links to help the reader navigate topics as shown in
+the examples:
+                                                            AC input connector          Example
+        Connector                   Connection                                             Characteristics
+                                                               Input supply: 99 to 264 V AC. Frequency: 47 to 63 Hz.
+                                                               No more than 55 VA while the radio transmits under any condition.
+         AC input                 Note:
+                                          The connections are shown as viewed on the rear panel of the radio.
+T6-D-USER-RV-EN                                                    Page xi
+© Park Air Systems Limited 2017
+Glossary of abbreviations, acronyms and technical terms
+   A                      Ampere
+   AC                     alternating current
+   Active                 The radio is operationally active (IP RRC terminology)
+   ALC                    automatic level control
+   ATC                    air traffic control
+   ATM                    air traffic management
+   BIT                    built-in-test
+   co-location            Refers to radios densely sited in space and/or frequency
+   CPLD                   complex programmable logic device
+   dB                     decibel
+   dBm                    dB relative to 1 mW
+   dBr                    dB relative to a specified level
+   DC                     direct current
+   ED-137                 Interoperability standards for VoIP ATM components
+   ESD                    electrostatic sensitive device
+   Ethernet               Computer network technologies
+   E1                     E-carrier system frame structure (ITU-T adopted)
+   E-BIT                  external bit signal
+   GPS                    Global Positioning System
+   HDB3 coding            High density bipolar of order 3 used in European E-carrier system
+   HMI                    Human Machine Interface
+   HTTPS                  Hypertext transfer protocol within a connection encrypted by transport layer security (TLS)
+   Hz                     Hertz
+   ICAO                   International Civil Aviation Organization
+   IEC                    International Electrotechnical Commission
+   Inactive               The radio is operationally inactive (IP RRC terminology)
+   Inhibit(ed)            Radio is prevented from transmitting and/or receiving by the user
+   IP                     Internet Protocol
+   ITU-T                  International Telecommunication Union - Telecommunications Standardisation Sector
+   kg                     kilogram
+   LAN                    local area network
+   LED                    light emitting diode
+   m                      metre
+   MAC                    media access control
+   Main/standby           The radio is operationally main or standby (analogue radio control terminology)
+   MARC                   multi access remote control
+   Mbits                  megabits
+   Mute                   Function which silences transmit audio that is below a set level
+T6-D-USER-RV-EN                                              Page xii
+© Park Air Systems Limited 2017
+Glossary of abbreviations, acronyms and technical terms (continued)
+   Network jitter         Variation in packet transit delay
+   Off-air standard       An extremely high stability RF frequency source, for example GPS
+   Ohm                    unit of resistance
+   OLED                   organic light emitting diode
+   Phantom PTT            DC control voltage applied to transmit audio input lines
+   Phantom squelch DC control voltage applied to receive audio output lines
+   pk-pk                  peak to peak
+   ppm                    parts per million
+   PTT                    press-to-transmit or push-to-talk
+   RCMS                   remote control and monitoring system
+   RF                     radio frequency
+   rms                    root mean square
+   RRC                    radio remote control
+   RSSI                   received signal strength indication
+   RS422                  Differential signalling standard
+   RS485                  Differential signalling standard for networks
+   Rx or RX               receiver
+   SCT                    simultaneous call transmission
+   SDR                    software defined radio
+   Self-receiving         The radio outputs its transmitted audio on its receive audio lines
+   SNMP                   Simple Network Management Protocol
+   squelch                receive audio/audio level is stopped
+   Tone keying            single frequency tone applied to transmit audio input lines used as the PTT signal
+   Tone squelch           single frequency tone applied to receive audio output lines used as the squelch signal
+   TR                     transceiver
+   TTL                    transistor-transistor logic
+   Tx or TX               transmitter
+   UHF                    ultra high frequency
+   USB                    universal serial bus
+   V                      Volt
+   VA                     Volt-Ampere
+   VCCS                   voice communications control system
+   VDL Mode 2             VHF air-ground Digital Link, data transmission Mode 2
+   VHF                    very high frequency
+   VoIP                   Voice over Internet Protocol
+   VSWR                   voltage standing wave ratio
+   W                      Watt
+   4-wire E & M           Analogue transmit and receive audio with squelch and PTT signalling
+T6-D-USER-RV-EN                                          Page xiii
+© Park Air Systems Limited 2017
+Cyber security recommendations
+   (1)    Change the default password on your equipment - the T6 web server is provided with a default password
+          as described in this documentation, this should be changed on all equipment immediately after
+          installation.
+   (2)    Change your passwords on a regular basis - the T6 web server requires a password to be accessed, these
+          passwords should be changed regularly.
+   (3)    Backup the configuration of each piece of equipment on a regular basis - this will ensure that if a piece
+          of equipment is attacked it can be restored quickly and easily.
+   (4)    Test backups to make sure they work and you have the data and configurations you need - restore your
+          data and/or configuration to another piece of equipment to check that the backups you are taking will
+          work when you need them most.
+   (5)    Secure equipment physically - this prevents access to equipment for unauthorised personnel and should
+          include secure rooms and locking USB and Ethernet ports.
+   (6)    Keep backup media secure - this should include both physical security, such as fire-proof storage in an
+          off site location, and cyber security, such as password protection that follows the advice previously
+          in the event of an attack.
+   (8)    Set locks on the radio - the front panel, IP ports and E1 port on the Park Air T6 radio can be locked from
+          the web server.
+T6-D-USER-RV-EN                                       Page xiv
+© Park Air Systems Limited 2017
+1.1 Introduction
+The Park Air T6-RV VHF receiver is a class-leading analogue and IP, voice and data radio, with the flexibility for
+any ATC scenario, integrated into a small light package.
+The Park Air T6-RV options:
+       There are four frequency range options that extend from 112 to 155.975 MHz
+       Software defined analogue and digital waveform options
+       Park Air SCT - Simultaneous Call Transmission detection.
+The options are shown in 1.2.2 Park Air T6-RV options.
+The Park Air T6-RV features:
+       Class-leading RF co-location performance
+       Extended service interval and service lifetime
+       2U height and half-width (compared to 19-inch standard fitting)
+       Tool-free installation into the Park Air C4 cabinet
+       No materials specified in the Restriction of Hazardous Substances (RoHS 2)
+       Backwards compatibility with the legacy T6 range for example, the Park Air E1-RIC.
+The radio’s IP connectivity provides:
+       VoIP operation in accordance with all editions of ED-137
+       Monitoring and control in accordance with ED-137
+       Comprehensive monitoring and control of radio features through SNMP v1, v2c and v3
+       HTTPS web server interface.
+The Park Air T6-RV accessories:
+       Connector kit
+       Mounting adaptor for legacy cabinets.
+The accessories are shown in 1.2.3 Park Air T6-RV accessories.
+T6-D-USER-RV-EN                                       Page 1-1                                           Overview
+© Park Air Systems Limited 2017
+1.1.1 Standalone operation
+The Park Air T6-RV can be used as a standalone desktop radio with the addition of a suitable AC and/or DC supply,
+       Park Air T6-A-CK connector kit
+       Park Air S2-HST6 headset.
+Installation details are shown in 3.1 Park Air T6 standalone installation.
+1.1.2 Park Air C4 cabinet installation
+The Park Air T6 radios and Park Air Z4 filters are specifically designed to fit the Park Air C4 cabinet. The C4 cabinet
+The Park Air C4 options:
+       40U or 30U capacity.
+Typical T6 radio and Z4 filter installation (rear):
+Installation details are shown in 3.2 Park Air C4 cabinet installation.
+T6-D-USER-RV-EN                                        Page 1-2                                               Overview
+© Park Air Systems Limited 2017
+1.2 Park Air T6-RV
+1.2.1 Park Air T6-RV product code
+ T6-RV                   VHF receiver
+1.2.2 Park Air T6-RV options
+ T6-O-112-137            112 MHz to 137 MHz frequency range for T6 radios
+ T6-O-112-156            112 MHz to 156 MHz frequency range for T6 radios
+ T6-O-118-137            118 MHz to 137 MHz frequency range for T6 radios
+ T6-O-118-156            118 MHz to 156 MHz frequency range for T6 radios
+                                                                                     Includes VoIP in accordance with all editions of
+ T6-O-AMV                AM-voice waveform for T6 radios
+                         Simultaneous Call Transmission detection algorithm for T6
+1.2.3 Park Air T6-RV accessories
+ T6-A-CK                 Connector kit for T6 radios                                 connector, N-type connector and RJ45 to RJ45
+                         Cooper B-Line cabinet mounting adaptor for one or two T6
+1.2.4 Park Air T6-RV documentation
+ T6-D-USER-RV-EN         User documentation for T6-RV in English
+T6-D-USER-RV-EN                                               Page 1-3                                                       Overview
+© Park Air Systems Limited 2017
+1.3.1 Web server
+A web server is hosted in the radio. The web server can be accessed via a network connection to any of the IP
+ports on the radio.
+The web server monitors the radio and changes the settings. The web server provides greater control of radio
+settings than the front panel.
+Options and firmware can be installed via the web server.
+See 5 Web server operation on page 5-1 for further information.
+1.3.2 Simultaneous Call Transmission (SCT) detection
+The Park Air T6-RV VHF receiver is able to detect, and alert the operator of, Simultaneous Call Transmission
+events as defined in ED-137.
+With the SCT option installed and enabled, if an SCT event is detected by the receiver, the radio alerts the
+connected VCCS equipment via the IP connection. The VCCS then alerts the operator.
+With the audio alert enabled, the radio provides an audible alert to the operator via the IP, E1 and audio
+connection(s) as appropriate.
+The SCT option can be turned on and off from the radio front panel and the web server, see 4.2.1 Settings on
+page 4-2 and 5.2.1 Settings on page 5-2. The audio alert and the detection algorithm are configurable via the
+radio’s web server, see 5.2.1 Settings on page 5-2.
+1.3.3 Internal RF switch control
+           RF switch control signal
+           Only enable the RF switch control setting on a radio that is connected directly to either another
+           Park Air T6 radio’s internal relay or a Park Air solid-state relay. The DC signal used for switching these
+           relays can cause other equipment to not function correctly and reduce system performance.
+The internal RF relay can be used to switch the RF path between a main/standby or transmit/receive pair. The
+Use the web server to enable the RF switch control setting, see 5.2.1 Settings on page 5-2. With the setting
+The RF switch control setting can also be used to control the Park Air Z4-SSRELAY solid-state relay without a
+T6-D-USER-RV-EN                                        Page 1-4                                             Overview
+© Park Air Systems Limited 2017
+2 Description
+The T6-RV interfaces are shown in this section.
+2.1 Front panel interfaces
+                                              Busy indicators                    Rotary/push switch
+                                                                                                                         LAN 3 connector
+                                                                                                                        Reference frequency
+                                                                                                                          monitor connector
+On/off switch                                                                                                                    connector
+ Soft function keys                                                           Status indicator          Loudspeaker
+                                        Control                                                             Notes
+     On/off switch               Front panel on/off of the radio                       See 2.1.1 On/off switch
+     Display                     Parameter fields and soft function icons              See 2.1.2 Display
+     Soft function keys                                                                See 2.1.3 Soft function keys
+     Busy indicators                                                                   See 2.1.5 Busy indicator
+     Rotary/push switch          Volume control, display control and selection         See 2.1.6 Rotary/push switch
+     Status indicator            BIT and radio inhibit status                          See 2.1.7 Status indicator
+                           Connector                                                       Connectivity
+     LAN 3                10/100 Mbps, RJ45
+                                                                See LAN 3 connector on page 7-1
+                          20 MHz high impedance output,
+                                                                See Reference frequency monitor connector on page 7-1
+                          Receive audio, LEMO™
+T6-D-USER-RV-EN                                                    Page 2-1                                                     Description
+© Park Air Systems Limited 2017
+2.1.1 On/off switch
+                        Control                                                        Notes
+          This action symbol is used in the document.
+2.1.2 Display
+This is a high resolution OLED display.
+                                                                                       In the example, two parameter fields are
+                                                                                       shown and one is blank. Up to three
+                  Parameter fields
+                                                                                       parameter fields can be shown or blank.
+                                                                               The display brightness decreases after 24
+             Soft function key icons
+2.1.3 Soft function keys
+There are three soft function keys below the display. Soft function icons are displayed above the keys and shown
+in 2.1.4 Soft function icons.
+2.1.4 Soft function icons
+     Soft function icon                Function                                        Notes
+                             Squelch override      The busy indicator illuminates
+                             Receive inhibited     The soft function key is disabled
+                             Back                  Previous menu
+                             Left or right         Moves the cursor
+                             Enter                 Same as when the rotary/push switch is pushed
+2.1.5 Busy indicator
+      Busy indicator                   Function                                        Notes
+                                                   The busy indicator illuminates amber.
+                             The radio receives
+                                                   A signal is present or the squelch has been defeated
+T6-D-USER-RV-EN                                          Page 2-2                                                    Description
+© Park Air Systems Limited 2017
+2.1.6 Rotary/push switch
+                                       Action                                                       Notes
+                                                                                  Changes selected volume setting.
+                                      Adjust the rotary/push switch               Changes the display menu.
+                                                                                  Changes values
+                                      Push the rotary/push switch
+                                                                                  Saves settings
+          These action symbols are used in the document.
+2.1.7 Status indicator
+The Status indicator is around the rotary/push switch.
+                   Status indicator        Action                                      Notes
+                                                          BIT status is Full Service
+                                                          BIT status is Reduced Service
+                                       Illuminates red    BIT status is No Service
+          These action symbols are used in the document.
+T6-D-USER-RV-EN                                               Page 2-3                                               Description
+© Park Air Systems Limited 2017
+2.2 Rear panel connectors
+                                                                              AUDIO connector                               LINK connector
+                                                                            FAC (facilities) connector                                   Not used
+                                   RF LINK connector                                  E1 connector                           FILTER connector
+                                            Earth stud connector                LAN 1 connector                              LAN 2 connector
+Each connector type is shown in the table below and associated connection cable colour codes.
+    Connector             Connector type                            Cable                                        Notes
+  DC input           Saf-D-Grid chassis plug                                                See DC input connector on page 7-6
+  AC input           IEC-C16 chassis plug                                                   See AC input connector on page 7-6
+  RF LINK            N-type socket                                                          See RF LINK connector on page 7-7
+                     M5 thread                                                              See Earth stud connector on page 7-6
+  AUDIO              RJ45 socket                                              Red           See AUDIO connector on page 7-2
+                                                                              Orange        See LINK connector on page 7-2
+  LINK               RJ45 socket
+                                                                              White         See J4 LINK cable on page 7-3
+  FAC                RJ45 socket                                              Yellow        See FAC (facilities) connector on page 7-3
+  E1                 RJ45 socket                                              Blue          See E1 connector on page 7-4
+  FILTER             RJ45 socket                                              Purple        See FILTER connector on page 7-4
+  LAN 1              RJ45 socket                                              Grey          See LAN 1 connector on page 7-5
+  LAN 2              RJ45 socket                                              Grey          See LAN 2 connector on page 7-5
+           The white J4 LINK cable is a non-standard cable. It connects a pair of radios configured for automatic
+           ACTIVE/INACTIVE control with the Park Air J4-4WEMSWITCH.
+T6-D-USER-RV-EN                                                    Page 2-4                                                        Description
+© Park Air Systems Limited 2017
+2.2.1 VoIP connectivity
+There are two ED-137 Ethernet connection options LAN 1 and LAN 2, on the rear of the radio:
+                                                                                             Ethernet connection (LAN 1)
+               Notes:                                                                        Ethernet connection (LAN 2)
+                    Each LAN connector must be connected to a separate subnet.
+The radio connected to two digital voice communication and control systems (VCCS):
+                                    VCCS 1                                                    VCCS 2
+                                                       Network 1             Network 2
+                                                LAN 1 connector          LAN 2 connector*
+                                                                                     The two ports on the rear of the radio
+                                                                   Radio             are for redundant system interface
+MARC Server for RCMS operation:
+                                    VCCS                                                   Park Air R4
+                                                       Network 1             Network 2
+                                                LAN 1 connector            LAN 2 connector (optional)
+                                  Park Air S4                                              Park Air R4
+                                                       Network 1             Network 2
+                                                LAN 1 connector            LAN 2 connector (optional)
+T6-D-USER-RV-EN                                                   Page 2-5                                                    Description
+© Park Air Systems Limited 2017
+2.2.2 E1 connectivity
+There is an E1 connection for digital radio systems, digitalised voice communication systems (VCCS) and RCMS:
+                                                                              E1 connection
+2.2.3 Analogue connectivity
+There is an AUDIO connection for analogue (4-wire E & M) radio systems:
+                                                                              Analogue connection (AUDIO)
+When two radios are paired, the analogue connection can be linked:
+                                                    Audio, PTT and squelch link
+                                                                        Two radios, whose ACTIVE setting is set
+                                                                        to AUTO, autonomously select one radio
+                                                                        as Active and the other as Inactive
+                                                                              Analogue connection (AUDIO)
+T6-D-USER-RV-EN                                    Page 2-6                                                   Description
+© Park Air Systems Limited 2017
+           J4 LINK cable
+           Do not use a standard CAT 6 cable to connect a pair of radios’ LINK connectors. The white J4 LINK
+           cable is a non-standard cable and must be used. It connects a pair of radios configured for automatic
+           ACTIVE/INACTIVE control with the Park Air J4-4WEMSWITCH. Only pins 3 and 7 are connected.
+As an alternative, the Park Air J4-4WEMSWITCH 2 way audio 4 wire E & M line switch (referred to in this section
+as the J4 E & M line switch) can be used to control main/standby audio operation:
+                                                                                                  Automatic or manual
+                                                                                                  control option
+                                                         Analogue connection (AUDIO)
+                                  J4 LINK connection*
+                                                         Analogue connection (AUDIO)                               line switch
+                                                                                                           Line connection
+                                                                                                  Control and Monitoring
+                                                              Standby radio
+                                                                                                  connection option*
+2.2.4 Auto-tune cavity filter connectivity
+There is a FILTER connection on the rear of the radio:
+                                                                                 Auto-tune cavity filter
+                                                                   RF                                              RF
+                                                                   connector                                connector
+When two radios are paired a J4 E & M line switch is used:
+                                                                   line switch                     Auto-tune cavity filter
+                                               FILTER control
+                                               FILTER control                         connector
+                                                                                            Control and Monitoring connection
+                                                 Standby radio                                              Note:
+                                                                                                            RF connections not shown
+T6-D-USER-RV-EN                                           Page 2-7                                                           Description
+© Park Air Systems Limited 2017
+2.2.5 Facilities connectivity
+There are general purpose outputs on the FAC (facilities) connector:
+                                                                          Active/Inactive state
+                                                                          Rx tape output
+                                                                          Squelch relay output
+                                                                          Supply output
+2.2.6 AC and DC connectivity
+There are both AC and DC inputs.
+More information on all the connectors is shown in 7 Connector information.
+                                                              Standalone operation                Main/standby operation
+                                                           Receive                               Receive
+                                                           Not used                              Standby receive RF link*
+                                                         *Uses the T6-RV internal solid-state RF relay.
+                                                         External Park Air solid-state relays and/or splitters will be required for
+           RF switch control signal
+           Only enable the RF switch control setting on a radio that is connected directly to either another
+           Park Air T6 radio’s internal relay or a Park Air solid-state relay. The DC signal used for switching these
+           relays can cause other equipment to not function correctly and reduce system performance.
+2.3.1 Standalone configuration
+T6-D-USER-RV-EN                                        Page 2-8                                                        Description
+© Park Air Systems Limited 2017
+2.3.2 Main/standby configurations
+                                                                                             RF switch control setting must be
+                                                                     Standby radio           enabled on the standby radio.
+                                                            FAC cable option*2
+                                                                                            Solid-state relay*1
+                                                                                               FAC cable option*2
+                                                                     DC switching option*3
+                                                                 Standby radio
+              (1)     DC switching or FAC cable option.
+                      signal. If the FAC cable option is required, both cables must be used.
+              (3)     If the DC switching option is required, the RF switch control setting must be enabled on both radios.
+T6-D-USER-RV-EN                                                Page 2-9                                                         Description
+© Park Air Systems Limited 2017
+                                                                                  Receiver splitter
+                                                            Standby radio
+2.3.3 Transmit/receive configurations
+                                                               Transmit/receive
+                                                                                  RF switch control setting must be
+                                                            Transmitter           enabled on the standby radio.
+T6-D-USER-RV-EN                                       Page 2-10                                                  Description
+© Park Air Systems Limited 2017
+                                                                                                Transmit/receive
+                                                                                             Solid-state relay*1
+                                                                                                FAC cable option*2
+                                                                       DC switching option*3
+              (1)     DC switching or FAC cable option.
+              (3)     If the DC switching option is required, the RF switch control setting must be enabled on both radios.
+T6-D-USER-RV-EN                                                Page 2-11                                                      Description
+© Park Air Systems Limited 2017
+2.4 Radio label
+The radio label is on the bottom of the radio.
+2.4.1 Safety label
+A safety label is on the bottom of the radio in English and/or French.
+2.4.2 Serial number label
+A serial number label is on the rear of the radio.
+2.4.3 QR code
+The QR code includes the serial number.
+T6-D-USER-RV-EN                                      Page 2-12           Description
+© Park Air Systems Limited 2017
+3 Installation
+           Dangerous voltage
+           You must be suitably qualified to terminate a mains supply to the equipment.
+           Earth connection
+           This equipment must be earthed. The earth terminal of the AC connector must be used as the safety
+           AC and/or DC supply
+           AC supply fuse rating
+           The radio AC supply must have a 5 Amp time-delay fuse fitted.
+3.1 Park Air T6 standalone installation
+           AC socket-outlet
+           The AC socket-outlet must be installed near the radio and must have easy access.
+required for a functional test of the installation.
+The AC supply cable specification is shown with AC input connector on page 7-6 and the DC supply cable
+specification is shown with DC input connector also on page 7-6.
+3.1.1 Connect the cables
+   (2)    Make sure the AC and/or DC supply cable/s is/are correctly connected.
+3.1.2 Switch on the radio
+Refer to 4 Front panel operation for further details.
+To make sure the radio is operational:
+   (1)    Make sure the Status Indicator is blue
+   (2)    Do an operational test in accordance with local regulations or when required by the user.
+T6-D-USER-RV-EN                                         Page 3-1                                      Installation
+© Park Air Systems Limited 2017
+3.2 Park Air C4 cabinet installation
+3.2.1 Tool-free installation
+                                                                                                           Park Air C4 cabinet (front)
+                                                                                                                  Cabinet shelf
+         Identify the required radio position
+                                                                                                                  Cabinet shelf
+                                                                Rear of radio
+           Hold the radio with both hands
+                                                                                                       Rear of radio
+           Slide the radio on the rear feet
+           to the rear of the shelf
+                                                                                                   Cabinet shelf
+                                                                                      Cabinet shelf
+           Engage the rear feet into the slots
+                                                                                      Profiled holes
+                                                                  Slide                                Rear of radio
+           Slide the radio until the front feet
+           locate in the profiled holes.
+                                                                          Cabinet shelf
+                                                                     Push                              Rear of radio
+           Push the radio back until the front feet
+           lock into the profiled holes.
+           (The front feet are profiled to lock in)
+                                                                          Cabinet shelf
+                                                                                                       Rear of radio
+           Tighten the earth stud.
+           This must be tight.
+                                                                                                        Tighten        earth stud
+           Failure to comply with this instruction will result in         Cabinet shelf
+           non-compliance with the EMC Directive 2014/30/EU.
+          The radio is correctly installed in the cabinet.
+T6-D-USER-RV-EN                                                    Page 3-2                                                          Installation
+© Park Air Systems Limited 2017
+3.2.2 Connect the cables
+If the radio is fitted to a wired position in the cabinet, the radio control cables are wrapped together.
+   (1)    Connect the RJ45 cables as applicable. The cables are colour-coded.
+                                     RJ45 cable colour            Radio RJ45 connection
+                                                  Red             AUDIO
+                                                  Yellow          FAC
+                                                  Yellow          FAC
+                                                  Blue            E1
+                                                  Purple          FILTER
+                                                  Grey            LAN 1
+                                                  Grey            LAN 2
+          The white J4 LINK cable is a non-standard cable. It connects a pair of radios configured for automatic
+          ACTIVE/INACTIVE control with the Park Air J4-4WEMSWITCH.
+   (3)    Connect the AC and /or DC supply cables.
+The radio is fully connected.
+3.2.3 Radio removal
+To remove a radio from a Park Air C4 cabinet:
+   (1)    Remove the cables in the opposite order to 3.2.2 Connect the cables.
+   (2)    Remove the radio from the cabinet in the opposite order to 3.2.1 Tool-free installation.
+T6-D-USER-RV-EN                                       Page 3-3                                              Installation
+© Park Air Systems Limited 2017
+3.3 Legacy Park Air T6 cabinet installation
+To fit a Park Air T6 radio to a Cooper B-Line cabinet, a mounting adaptor is to be used.
+3.3.1 Legacy Park Air T6 cabinet accessories
+                    T6-A-CMA1           Cooper B-Line cabinet mounting adaptor for 1 or 2 T6 radios
+3.3.2 Mounting adaptor installation
+To fit the mounting adaptor to a Cooper B-Line cabinet:
+   (1)    Identify the cabinet position where the radio is to be fitted.
+   (2)    Use the four (4) cabinet fixing bolts provided to fit the mounting adaptor.
+To fit a T6 radio to the mounting adaptor, see 3.2.1 Tool-free installation.
+T6-D-USER-RV-EN                                          Page 3-4                                     Installation
+© Park Air Systems Limited 2017
+4 Front panel operation
+The easy-to-use menu-driven T6 radio has a clear, easy-to-read screen and icons. To help the user, the switch and
+soft key icons detailed in 2 Description are shown in the instruction steps.
+4.1 Turn the radio on
+   (1)    Make sure the radio is connected to an AC and/or DC supply.
+The radio then initialises.
+   (3)    The icons illuminate
+   (4)    The display shows:
+                                              
+The radio then shows the home screen.
+4.1.1 Home screen
+An example of the home screen:
+A typical home screen shows the channel and the waveform option. The channel shown is the ICAO channel as
+defined in Annex 10 to the Convention on International Civil Aviation. The channel designation is dependant on
+While the home screen is shown,            will adjust the loudspeaker or headset volume.
+                                           
+The display will return to the Home screen after 3 seconds of inactivity on the volume screen.
+The display will return to the Home screen after 5 minutes of inactivity on any other screen.
+T6-D-USER-RV-EN                                     Page 4-1                                    Front panel operation
+© Park Air Systems Limited 2017
+4.2 The screen menus
+4.2.1 Settings
+These are the radio settings. To find Settings:
+   (1)    Select
+   (2)    Scroll             so that Settings is shown in the middle parameter field.
+To enter the settings list:
+The settings list screen is shown.
+                                               
+To change a setting, the Channel setting is shown as an example:
+   (1)    Scroll             so that the required setting is shown.
+   (2)    Select             or push
+   (3)    Adjust
+If a cursor is displayed:
+   (4)    Use             to move cursor
+To save the new setting:
+   (1)    Select             or push
+There is a 3 second delay between a setting being saved and it being stored in the radio’s memory. All of the radio
+settings are shown, in order, on page 4-3.
+To go back to the menu screen:
+   (1)    Select
+To go back to the home screen:
+   (1)    Select
+T6-D-USER-RV-EN                                         Page 4-2                              Front panel operation
+© Park Air Systems Limited 2017
+ Settings                  Description                        Notes                                                     Default
+                                                              Selection of LOUDSPEAKER (shown) or HEADSET
+         Loudspeaker/Headset volume         volume.                                                   LOUDSPEAKER
+                                                              Adjust the volume setting with the rotary/push switch
+                           ICAO channel                       Example of ICAO channel
+                                                              OFF or 1 to 100, set to OFF if frequency changed
+                           ICAO channel preset                                                                          OFF
+                                                              Presets are stored via the web server, see
+                                                              5.3.4 How to store a preset on page 5-8
+           Reference frequency                0.0 to 100.0 %                                            50.0 %
+               Receive audio AGC                  ON or OFF                                                 ON
+           Receive squelch level              -114 to -60 dBm                                           -107 dBm
+            Squelch option                     CARRIER or S/N or OVERRIDE                                S/N
+                Radio inhibit                      ON or OFF                                                 OFF
+               Radio active or inactive status    ACTIVE or INACTIVE                                        ACTIVE
+                Radio active or inactive control   AUTO or MANUAL                                            AUTO
+     
+                           28V supply for RF switching                                                                  OFF
+                                                              Display only, this setting can only be changed remotely
+    
+                           Simultaneous Call Transmission                                                               ON
+                                                              Only available if option is installed
+     
+                           Subnet mask (LAN 1)                Example of subnet mask (LAN 1)                            0.0.0.0
+     
+                           Subnet mask (LAN 2)                Example of subnet mask (LAN 2)                            0.0.0.0
+     
+                           Subnet mask (LAN 3)                Example of subnet mask (LAN 3)                            255.255.255.0
+                           Default Gateway                                                                              0.0.0.0
+Settings are changed to suit system engineering and/or user requirements.
+          A web server is hosted in the radio. To set a radio setting via the web server, see 5.2.1 Settings.
+T6-D-USER-RV-EN                                               Page 4-3                                           Front panel operation
+© Park Air Systems Limited 2017
+This is the operational status of the radio. To find Status:
+   (1)    Select
+   (2)    Scroll             so that Status is shown in the middle parameter field.
+To enter the status list:
+The status list screen is shown:
+                                                 
+To select Status Messages, Monitoring, Receiver Test or Status Reset:
+   (1)    Scroll              as necessary.
+To go back to the menu screen:
+   (1)    Select
+To go back to the home screen:
+   (1)    Select
+The status list is shown on page 4-5.
